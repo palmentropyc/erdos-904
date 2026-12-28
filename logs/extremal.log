@@ -1,0 +1,13 @@
+all graphs, n=2: 2 graphs; types (E) 0, (O1) 0, (O2) 0, (O3) 0; 0 exceptions to Theorem 1, 0 graphs below the formula; 0 pairs (r,m) for Theorem 2(a), 0 wrong values
+all graphs, n=3: 4 graphs; types (E) 1, (O1) 0, (O2) 0, (O3) 0; 0 exceptions to Theorem 1, 0 graphs below the formula; 0 pairs (r,m) for Theorem 2(a), 0 wrong values
+all graphs, n=4: 16 graphs; types (E) 4, (O1) 0, (O2) 0, (O3) 0; 0 exceptions to Theorem 1, 0 graphs below the formula; 0 pairs (r,m) for Theorem 2(a), 0 wrong values
+all graphs, n=5: 84 graphs; types (E) 8, (O1) 6, (O2) 0, (O3) 0; 0 exceptions to Theorem 1, 0 graphs below the formula; 1 pairs (r,m) for Theorem 2(a), 0 wrong values
+all graphs, n=6: 936 graphs; types (E) 110, (O1) 0, (O2) 0, (O3) 0; 0 exceptions to Theorem 1, 0 graphs below the formula; 2 pairs (r,m) for Theorem 2(a), 0 wrong values
+all graphs, n=7: 16758 graphs; types (E) 533, (O1) 90, (O2) 0, (O3) 0; 0 exceptions to Theorem 1, 0 graphs below the formula; 4 pairs (r,m) for Theorem 2(a), 0 wrong values
+all graphs, n=8: 602544 graphs; types (E) 23378, (O1) 3, (O2) 1800, (O3) 0; 0 exceptions to Theorem 1, 0 graphs below the formula; 6 pairs (r,m) for Theorem 2(a), 0 wrong values
+all graphs, n=8: 602544 graphs; types (E) 23378, (O1) 3, (O2) 0, (O3) 0; 1800 exceptions to Theorem 1, 0 graphs below the formula; 6 pairs (r,m) for Theorem 2(a), 0 wrong values
+control rejected as expected: bin/extremal 8 2
+all graphs, n=6: 936 graphs; types (E) 110, (O1) 0, (O2) 0, (O3) 0; 0 exceptions to Theorem 1, 145 graphs below the formula; 2 pairs (r,m) for Theorem 2(a), 12 wrong values
+control rejected as expected: bin/extremal 6 3
+all graphs, n=7: 16758 graphs; types (E) 533, (O1) 90, (O2) 0, (O3) 0; 0 exceptions to Theorem 1, 0 graphs below the formula; 4 pairs (r,m) for Theorem 2(a), 1 wrong values
+control rejected as expected: bin/extremal 7 4

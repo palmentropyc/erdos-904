@@ -1,0 +1,10 @@
+part 1: graphs of the types {'E': 700, 'O1': 167, 'O2': 102, 'O3': 24} have the predicted number of edges and value; 267 changed graphs have a larger value (control)
+part 2: r=3 n=120 m=3888: value 192, 2rm/n = 194.4, loss 2.4, (r-2)x^2/8n = 2.2, bound (a) 15.6
+part 2: r=3 n=240 m=15552: value 384, 2rm/n = 388.8, loss 4.8, (r-2)x^2/8n = 4.3, bound (a) 31.2
+part 2: r=4 n=97 m=3198: value 262, 2rm/n = 263.8, loss 1.8, (r-2)x^2/8n = 1.9, bound (a) 11.8
+part 2: r=4 n=160 m=8745: value 434, 2rm/n = 437.2, loss 3.2, (r-2)x^2/8n = 2.9, bound (a) 16.4
+part 2: r=5 n=61 m=1409: value 230, 2rm/n = 231.0, loss 1.0, (r-2)x^2/8n = 1.0, bound (a) 5.8
+part 2: r=5 n=100 m=3798: value 378, 2rm/n = 379.8, loss 1.8, (r-2)x^2/8n = 1.5, bound (a) 7.9
+part 2: 59 graphs G_w satisfy the bounds; 39 of them have no r-clique with degree sum 2rm/n (control: the bound for m >= t_r(n) fails)
+part 3: Theorem 2(b) holds for 3690 triples (n,m,r) with n <= 10^6, r <= 12; with 7n for 8n the graphs G_w do not give it in 173 cases (control)
+OK constructions
